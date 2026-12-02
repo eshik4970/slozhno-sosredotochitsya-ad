@@ -224,3 +224,13 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+@media (768px <= width < 1024px) {
+  .section_reason, .section_advice {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .section_reason .section__articles,
+  .section_advice .section__articles {
+    grid-column: 2;
+  }
+}
