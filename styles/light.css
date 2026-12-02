@@ -8,6 +8,7 @@
   --decor-text-color: #353430;
   --hero-color: #ffc2e6;
   --hero-shadow: #ff8dcb;
+  --desktop-hero-shadow: #ff0070;
   --menu-color: #353430;
   --hover-color: rgb(50 49 45 / 40%);
   --rec-display: none;
@@ -23,6 +24,7 @@
     --decor-text-color: #353430;
     --hero-color: #ffc2e6;
     --hero-shadow: #ff8dcb;
+    --desktop-hero-shadow: #ff0070;
     --menu-color: #353430;
     --hover-color: rgb(50 49 45 / 40%);
     --rec-display: none;
