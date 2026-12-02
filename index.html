@@ -5,10 +5,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Сложно сосредоточиться</title>
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,77 @@
           </li>
         </ul>
       </nav>
+      <h1 class="header__title hero-title">no focus</h1>
+      <p class="header__description title-decor">Что делать, когда не можешь делать ничего<br />Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
     </header>
+    <main class="content">
+      <section class="section section_reason">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="article__title title-decor">Многозадачность</h3>
+            <p class="article__text">Когда мы пытаемся выполнять несколько задач одновременно, внимание постоянно переключается. Из-за этого сложнее удерживать в памяти детали и возвращаться к прерванной работе.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Дофамин</h3>
+            <p class="article__text">Новые сообщения и уведомления привлекают внимание. Быстрые развлечения могут отвлекать от задач, результат которых становится заметен только спустя время.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_factors">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__articles">
+          <article class="article">
+            <h3 class="article__title title-decor">Многозадачность</h3>
+            <p class="article__text">Постоянное переключение между делами мешает глубоко погрузиться в одну задачу.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Еда</h3>
+            <p class="article__text">Регулярное питание помогает поддерживать энергию в течение дня.</p>
+          </article>
+          <article class="article">
+            <h3 class="article__title title-decor">Гаджеты</h3>
+            <p class="article__text">Уведомления и социальные сети могут прерывать работу. Попробуйте отключить лишние оповещения.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section section_advice">
+        <h2 class="section__title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="section__articles">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Представьте небо и облака</h4>
+            <p class="article__text">Сделайте короткую паузу и направьте внимание на дыхание.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Включите музыку</h4>
+            <p class="article__text">Попробуйте спокойную музыку без слов, если она не мешает вашей работе.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Прогуляйтесь</h4>
+            <p class="article__text">Небольшая прогулка поможет сменить обстановку и отдохнуть.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Хорошо ешьте</h4>
+            <p class="article__text">Не забывайте о регулярных приёмах пищи и воде.</p>
+          </article>
+          <article class="article">
+            <h4 class="article__title title-decor article__title_regular">Читайте</h4>
+            <p class="article__text">Выделите время для чтения без уведомлений и других отвлекающих факторов.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="title-decor gallery__title">А можно в картинках?</h2>
+        <img class="gallery__image gallery__image_sunset" src="./images/sunset.webp" alt="Закат над горами и морем" loading="lazy" />
+        <img class="gallery__image gallery__image_ice-cream" src="./images/ice-cream.png" alt="Мороженое в виде котиков" loading="lazy" />
+        <img class="gallery__image gallery__image_tape" src="./images/tape.webp" alt="Розовая аудиокассета" loading="lazy" />
+        <img class="gallery__image gallery__image_books" src="./images/books.png" alt="Стопка книг с чашкой" loading="lazy" />
+        <img class="gallery__image gallery__image_street" src="./images/street.webp" alt="Улица в розовых и фиолетовых тонах" loading="lazy" />
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title hero-title">focus</h2>
+    </footer>
   </body>
 </html>
